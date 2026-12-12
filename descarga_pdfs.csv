@@ -1,0 +1,441 @@
+﻿id,doi,tipo_url,status,fuente,url_final,archivo,bytes,nota
+Robertson1993,10.1145/168642.168652,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_403)
+Eick1992,10.1109/32.177365,doi,descargado_cached,,,Eick1992.pdf,1226690,PDF ya existía (reanudado)
+Oelke2007,10.1109/VAST.2007.4389004,doi,descargado_cached,,,Oelke2007.pdf,812389,PDF ya existía (reanudado)
+Wattenberg2008,10.1109/TVCG.2008.172,doi,descargado_cached,,,Wattenberg2008.pdf,3233810,PDF ya existía (reanudado)
+AbdulRahman2013,10.1111/cgf.12125,doi,descargado_cached,,,AbdulRahman2013.pdf,2191307,PDF ya existía (reanudado)
+Wang2013_1,10.1109/THMS.2013.2285047,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wang2013_2,10.1109/THMS.2013.2285047,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex [DOI duplicado; ver Wang2013_1]
+Gambette2010,10.1007/978-3-642-10745-0_61,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:red_error)
+Dou2013,10.1109/TVCG.2013.162,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Havre2002,10.1109/2945.981848,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Oelke2013,10.1111/cgf.12124,doi,descargado,unpaywall,https://kops.uni-konstanz.de/server/api/core/bitstreams/c5e6d7f1-181c-429b-93b7-ce75daf30545/content,Oelke2013.pdf,180867,180867 bytes
+Deller2008,10.1145/1378773.1378789,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Freeman1996,10.1145/381854.381893,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Salton1994,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Lin1992,10.1109/VISUAL.1992.235198,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wise1995,10.1109/INFVIS.1995.528686,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Collins2009,10.1109/VAST.2009.5333443,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Lee2010,10.1109/TVCG.2010.194,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Milgram1976,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Rennison1994,10.1145/192426.192429,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Krstajic2013,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Gansner2013,10.7155/jgaa.00302,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Zhang2013_1,10.1145/2493102.2493110,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Zhang2013_2,10.1145/2493102.2493110,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex [DOI duplicado; ver Zhang2013_1]
+Ham2009,10.1109/TVCG.2009.165,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Cui2012,10.1145/2089094.2089096,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kaban2002,10.1023/A%3A1013673310093,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Collins2009_2,10.1109/TVCG.2009.122,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Collins2009_3,10.1111/j.1467-8659.2009.01439.x,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Paley2002,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Strobelt2009,10.1109/TVCG.2009.139,doi,descargado,unpaywall,https://kops.uni-konstanz.de/server/api/core/bitstreams/d4286183-e421-41af-a08a-45d4ed4b701a/content,Strobelt2009.pdf,1881096,1881096 bytes
+Goerg2013,10.1109/TVCG.2012.324,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:http_404)
+Bosch2013,10.1109/TVCG.2013.186,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Luo2012,10.1109/TVCG.2010.225,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Chen2006,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Mao2007,10.1109/TVCG.2007.70592,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Brew2011,10.1109/ICDMW.2011.61,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:http_405)
+Stoffel2012,10.1111/j.1467-8659.2012.03109.x,doi,descargado,unpaywall,https://kops.uni-konstanz.de/server/api/core/bitstreams/ac84c65b-bbd7-41cb-862e-a490f100c490/content,Stoffel2012.pdf,1208592,1208592 bytes
+Riehmann2012,10.1109/TVCG.2012.96,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Paulovich2012,10.1111/j.1467-8659.2012.03107.x,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wattenberg2002,10.1109/INFVIS.2002.1173155,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wanner2012,,pdf_directo,url_muerto,,,,,no_es_pdf: sin magic bytes %PDF (HTML u otro)
+Viegas2009,10.1109/TVCG.2009.171,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Gretarsson2012,10.1145/2089094.2089099,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Fischer2012,10.1145/2245276.2245432,doi,descargado,unpaywall,https://kops.uni-konstanz.de/bitstreams/6f64df48-9963-4e7e-abb0-ec8aff7eaf3b/download,Fischer2012.pdf,1161266,1161266 bytes
+Drieger2012,,pdf_directo,url_muerto,,,,,http_502: HTTP 502
+Dou2012,10.1109/VAST.2012.6400485,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Angus2012,10.1109/TVCG.2011.100,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Alsakran2012,10.1109/MCG.2011.91,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wu2011,10.1111/j.1467-8659.2011.01923.x,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Lee2012,10.1111/j.1467-8659.2012.03108.x,doi,descargado,semanticscholar,http://www.cc.gatech.edu/%7Ejohn.stasko/papers/eurovis12-ivis.pdf,Lee2012.pdf,1728238,1728238 bytes
+Correll2011,10.1111/j.1467-8659.2011.01922.x,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Jusufi2014,10.5220/0004754301950203,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:no_es_pdf)
+Cao2011,10.1109/ICDM.2011.135,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Krstajic2011,10.1109/TVCG.2011.179,doi,descargado,unpaywall,https://kops.uni-konstanz.de/server/api/core/bitstreams/259781fe-e3d8-48c8-b70e-0b237eba98c4/content,Krstajic2011.pdf,5431041,5431041 bytes
+Xu2013,10.1109/TVCG.2013.221,doi,descargado,unpaywall,https://dr.ntu.edu.sg/bitstream/10356/100396/1/Xu%20et%20al_2013_TVCG.pdf,Xu2013.pdf,4373938,4373938 bytes
+Krstajic2010,10.1109/ICDEW.2010.5452710,doi,descargado,unpaywall,https://kops.uni-konstanz.de/server/api/core/bitstreams/cc23805c-cc4d-4eb5-b050-6a0479662dca/content,Krstajic2010.pdf,1647658,1647658 bytes
+Endert2013,10.1109/BigData.2013.6691709,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Dou2011,10.1109/VAST.2011.6102461,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Chou2011,10.1111/j.1467-8659.2011.01921.x,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Geng2015,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Cui2011,10.1109/TVCG.2011.239,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Cao2010,10.1109/TVCG.2010.154,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Lescovec2009,10.1145/1557019.1557077,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+AlbrechtBuehler2005,10.1109/MCG.2005.70,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+DeCamp2005,,pdf_directo,descargado,pdf_directo,http://media.mit.edu/cogmac/publications/IEEEIcons.pdf,DeCamp2005.pdf,1605022,1605022 bytes
+Gregory2006,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Abbasi2007,10.1145/1255175.1255178,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Don2007,10.1145/1321440.1321473,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Benson2008,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Andrews2002,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Brandes2003,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Hetzler2004,10.1109/MCG.2004.22,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kerr2003,10.1109/INFVIS.2003.1249028,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Paulovich2008,10.1109/TVCG.2008.138,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Fekete2000,10.1145/336597.336632,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Monroy2002,10.1007/3-540-36222-3_4,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Zhao2007,,pdf_directo,descargado,pdf_directo,http://www.icwsm.org/papers/3--Zhao-Mitra.pdf,Zhao2007.pdf,293367,293367 bytes
+Makki2014,10.5220/0004745301780186,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:no_es_pdf)
+Subasic2008,10.1109/ICDM.2008.138,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_404)
+Regan2010,10.1145/1868914.1869023,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Oelke2014,10.1111/cgf.12376,doi,descargado,unpaywall,https://kops.uni-konstanz.de/bitstreams/4abfcb09-0d0e-4514-879a-5e71e0528f15/download,Oelke2014.pdf,730737,730737 bytes
+Kochtchi2014,10.1111/cgf.12377,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hoque2014,10.1111/cgf.12378,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Weiler2015,10.5220/0005292900290039,doi,descargado,unpaywall,https://kops.uni-konstanz.de/server/api/core/bitstreams/afbb7b47-dedb-4ef2-9324-fc22ca10e20c/content,Weiler2015.pdf,2177171,2177171 bytes
+Eck2010,10.1007/s11192-009-0146-3,doi,descargado,unpaywall,https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf,Eck2010.pdf,937111,937111 bytes
+Diakopoulos2014,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Alexander2014,10.1109/VAST.2014.7042493,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Choo2013,10.1109/TVCG.2013.212,doi,descargado,semanticscholar,http://www.cc.gatech.edu/~hpark/papers/2013_tvcg_utopian.pdf,Choo2013.pdf,1363019,1363019 bytes
+Endert2012,10.1145/2207676.2207741,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wanner2009,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Chen2009,10.1109/TVCG.2009.140,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kim2011,10.1109/HICSS.2011.499,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Rohrdantz2012,10.1145/2089094.2089102,doi,descargado,unpaywall,https://kops.uni-konstanz.de/bitstreams/1dbfc3fa-4bdc-4f60-a077-ede82b41c9d1/download,Rohrdantz2012.pdf,1905537,1905537 bytes
+Chuang2012,10.1145/2207676.2207738,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Krstajic2012,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Rohrdantz2012_2,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Hao2013_1,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Hao2013_2,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Hao2013_3,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Hao2013_4,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Wu2010,10.1109/TVCG.2010.183,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Fortuna2005,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Biuk-Aghai2013,10.1007/s11432-013-4867-9,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Oelke2012,10.2312/PE/EuroVAST/EuroVA12/049-053,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Oelke2009,10.1109/VAST.2009.5333919,doi,descargado,unpaywall,https://kops.uni-konstanz.de/server/api/core/bitstreams/caa48f1a-d58a-4a6d-9a5e-a90a19d85326/content,Oelke2009.pdf,1432454,1432454 bytes
+Steed2012,,pdf_directo,url_muerto,,,,,no_es_pdf: sin magic bytes %PDF (HTML u otro)
+Janicke2014,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Siirtola2014,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Kaufer2006,10.1109/TPC.2006.880743,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wielfaert2013,,pdf_directo,url_muerto,,,,,http_403: HTTP 403
+Behrisch2012,10.2312/PE/EuroVAST/EuroVA12/061-065,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Huron2013,10.1109/TVCG.2013.227,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:red_error)
+Gao2014,10.1145/2556288.2557228,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hullman2013,10.1145/2470654.2481374,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Rooney2014,10.1080/10447318.2014.905422,doi,oa_bloqueado,,,,,1 candidatas fallidas (openalex:red_error)
+Hilpert2011,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Duan2012,10.1145/2397696.2397700,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Liu2009,10.1145/1645953.1646023,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Gali2012,10.1145/2212776.2223661,doi,descargado,unpaywall,https://openresearch.ocadu.ca/id/eprint/1537/1/Diamond_Visualizing_2012.pdf,Gali2012.pdf,816530,816530 bytes
+Gali2012_2,10.1145/2212776.2223661,doi,descargado,unpaywall,https://openresearch.ocadu.ca/id/eprint/1537/1/Diamond_Visualizing_2012.pdf,Gali2012_2.pdf,816530,copia de Gali2012 (DOI duplicado)
+Gali2012_3,10.1145/2212776.2223661,doi,descargado,unpaywall,https://openresearch.ocadu.ca/id/eprint/1537/1/Diamond_Visualizing_2012.pdf,Gali2012_3.pdf,816530,copia de Gali2012 (DOI duplicado)
+Almutairi2013,10.1515/text-2013-0031,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Koch2014,10.1109/TVCG.2014.2346677,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Brehmer2014,10.1109/TVCG.2014.2346431,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Cui2014,10.1109/TVCG.2014.2346433,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Liu2014,10.1109/VAST.2014.7042494,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Zhao2014,10.1109/TVCG.2014.2346922,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Bradel2014,10.1109/VAST.2014.7042492,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Gomez-Nieto2014,10.1109/TVCG.2013.242,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Isaacs2014,10.1109/TVCG.2014.2346743,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Lu2014,10.1109/VAST.2014.7042495,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Sun2014,10.1109/TVCG.2014.2346919,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wu2014,10.1109/TVCG.2014.2346920,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Cao2012,10.1109/TVCG.2012.291,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wang2015,10.1109/PACIFICVIS.2015.7156368,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Chen2014,10.1109/VAST.2014.7042508,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Ha2014,10.1109/LDAV.2014.7013215,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Zhao2014_2,10.1109/VAST.2014.7042496,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Etiene2014,10.1109/VAST.2014.7042513,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Belmonte2014,10.1109/VAST.2014.7042502,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Akyigit2014,10.1109/VAST.2014.7042497,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Koven2014,10.1109/VAST.2014.7042518,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Serim2014,10.1109/VAST.2014.7042527,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kucher2016,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Burch2014,10.1109/IV.2014.72,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kraft2013,10.1109/LDAV.2013.6675163,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+MacEachren2011,10.1109/VAST.2011.6102456,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Guzman2013,10.1109/VISSOFT.2013.6650529,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Guzman2014,10.1109/VISSOFT.2014.33,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Chuang2012_2,10.1145/2254556.2254572,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wang2012,10.1111/j.1467-8659.2012.03120.x,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Jankowska2012,10.1109/VAST.2012.6400484,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hearst1995,10.1145/223904.223912,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hearst1997,10.1145/258525.258582,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_403)
+Miller1998_1,10.1109/VISUAL.1998.745302,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Miller1998_2,10.1109/VISUAL.1998.745302,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex [DOI duplicado; ver Miller1998_1]
+Miller1998_3,10.1109/VISUAL.1998.745302,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex [DOI duplicado; ver Miller1998_1]
+Rohrer1998,10.1109/INFVIS.1998.729568,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Sebrechts1999,10.1145/312624.312634,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_403)
+Liu2005,10.1145/1060745.1060797,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wright2006,10.1145/1124772.1124890,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Gamon2008,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Butt2014,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Mayer2014,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Theron2014,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Gad2015,10.1109/TVCG.2014.2388208,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kempter2014,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Wensel2008,10.1145/1462014.1462025,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Miao2009,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Diakopoulos2010,10.1109/VAST.2010.5652922,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Dork2010,10.1109/TVCG.2010.129,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:http_404)
+Spangler2010,10.1109/ICDMW.2010.188,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Nualart2013,,sin_doi,sin_doi,,,,,URL no contiene DOI
+PerezMontoro2015,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Alper2011,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Sun2011,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Crossno2011,10.1109/ICTAI.2011.162,doi,descargado,unpaywall,https://www.osti.gov/servlets/purl/1661491,Crossno2011.pdf,1291465,1291465 bytes
+Forbes2011,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Marcus2011,10.1145/1978942.1978975,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:no_es_pdf)
+Forbes2012,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Zhao2012,10.1109/TVCG.2012.226,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:red_error)
+Viegas2013,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Brooks2014,10.1007/978-3-319-10831-5_1,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kumamoto2014,10.1145/2684200.2684279,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Liu2015,10.1109/TKDE.2014.2324581,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Gold2015,10.2312/eurovisshort.20151130,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Riehmann2015,10.1111/cgf.12618,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Diakopoulos2015,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Ganesan2015,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Teng2015,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Steed2015,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Wanner2011,10.1145/1988688.1988705,doi,descargado,unpaywall,https://kops.uni-konstanz.de/server/api/core/bitstreams/5c855d40-5b17-4b25-a528-4e960546f4de/content,Wanner2011.pdf,6056627,6056627 bytes
+Adams2011,10.1145/2072298.2072044,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Scharl2012,10.1145/2305484.2305511,doi,descargado,unpaywall,https://eprints.weblyzard.com/50/1/scharl2012a-exploitationOfKnowledge.pdf,Scharl2012.pdf,1949885,1949885 bytes
+Xu2011,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Gamon2005,10.1007/11552253_12,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Cao2015,10.1007/s12650-014-0246-x,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Le2014,10.1145/2623330.2623620,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:no_es_pdf)
+Ingram2015,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Spoerri1993,10.1109/VISUAL.1993.398863,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:http_403)
+Ribler2000,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Abbasi2006,10.1007/11760146_6,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Burch2013,10.1109/IV.2013.5,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Nguyen2011,10.1109/IV.2011.43,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Culy2011,10.1109/IV.2011.42,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Costagliola2011,10.1109/IV.2011.95,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Eler2009,10.1109/IV.2009.31,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+PascualCid2009,10.1109/IV.2009.14,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Rusu2009,10.1109/IV.2009.57,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Thai2008,10.1109/IV.2008.28,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Slingsby2007,10.1109/IV.2007.71,doi,descargado,unpaywall,https://openaccess.city.ac.uk/id/eprint/399/1/Interactive_Tag_Maps_and_Tag_Clouds_for_the_Multiscale_Exploration_of_Large_Spatio-temporal_Datasets.pdf,Slingsby2007.pdf,6840583,6840583 bytes
+Weber2007,10.1109/IV.2007.108,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Akaishi2007,10.1109/IV.2007.80,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Smith2001,10.1145/365024.365073,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Jacquemin2006,10.1109/IV.2006.78,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Paulovich2006_1,10.1109/IV.2006.122,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Paulovich2006_2,10.1109/IV.2006.104,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Chen2006_2,10.1002/asi.20317,doi,descargado,semanticscholar,http://cluster.cis.drexel.edu/~cchen/citespace/doc/JASIST_CiteSpace_preprint.pdf,Chen2006_2.pdf,459566,459566 bytes
+Zhu2007,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Robertson1998,10.1145/288392.288596,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_403)
+Sudarsky2002,10.1109/IV.2002.1028749,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kienreich2005,10.1109/IV.2005.142,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Taskaya2003,10.1109/IV.2003.1217997,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:no_es_pdf)
+Yeap2005,10.1109/IV.2005.153,doi,descargado,unpaywall,https://openrepository.aut.ac.nz/bitstreams/55803651-b49b-4df2-aec1-b468cd48aeaf/download,Yeap2005.pdf,423983,423983 bytes
+Perez2004,10.1109/IV.2004.1320163,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Chigona2002,10.1109/IV.2002.1028790,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+OConnor2014,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Wecker2014,10.1145/2598153.2600056,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kuang2014,10.1145/2598153.2600041,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Prasojo2015,,sin_url,sin_doi,,,,,fila sin URL
+Kerren2013,10.1007/978-1-4471-4303-1_5,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_403)
+Munezero2015,10.1007/978-3-319-18117-2_6,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Liu2003,10.1145/765891.765961,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Cao2016,10.1109/TVCG.2015.2467196,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Fukuhara2007,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Mishne2006,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Lu2016,10.1109/TVCG.2015.2467991,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Afzal2012,10.1109/TVCG.2012.264,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:http_404)
+Strobelt2016,10.1109/TVCG.2015.2467759,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Heimerl2016,10.1109/TVCG.2015.2467621,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Janicke2016,10.1109/TVCG.2015.2467620,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Yatani2011,10.1145/1978942.1979167,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wang2013_3,10.1145/2468356.2468673,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Annett2008,10.1007/978-3-540-68825-9_3,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Tat2006,10.1109/HICSS.2006.107,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Beck2016,10.1109/TVCG.2015.2467757,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Marrese-Taylor2013,10.1109/WI-IAT.2013.193,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_500)
+Kranjc2015,,sin_doi,sin_doi,,,,,URL no contiene DOI
+DiCaro2013,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Kim2014,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Scharl2016,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Brath2015,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Olsen1993,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Liu2016,10.1109/TVCG.2015.2467554,doi,descargado,unpaywall,https://arxiv.org/pdf/1512.04038,Liu2016.pdf,9553619,9553619 bytes
+Cho2016,10.1109/TVCG.2015.2467971,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+McCurdy2016,10.1109/TVCG.2015.2467811,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Subasic2001,10.1109/91.940962,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Mohammad2012,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Kang2011,10.1109/NLPKE.2011.6138166,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Lee2010_2,10.1145/2002353.2002360,doi,descargado,unpaywall,https://doras.dcu.ie/15070/2/IVITA2010-camera-ready.pdf,Lee2010_2.pdf,1095680,1095680 bytes
+Li2009,10.1109/NLPKE.2009.5313815,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Gobron2010,10.1007/s00371-010-0446-x,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_405)
+Jiang2016,10.1007/s12650-015-0323-9,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wanner2016,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Zhao2012_2,10.1145/2339530.2339772,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Zhang2009,10.1007/978-3-642-04409-0_22,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Schaefer2010,10.1109/ICSC.2010.40,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Small2011,10.1007/s11192-011-0349-2,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hinrichs2016,10.1109/TVCG.2015.2467452,doi,descargado,unpaywall,https://research-repository.st-andrews.ac.uk/bitstream/10023/7687/1/infoVis2015_sciFi_final.pdf,Hinrichs2016.pdf,5403652,5403652 bytes
+Alexander2016,10.1109/TVCG.2015.2467618,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Fulda2016,10.1109/TVCG.2015.2467531,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Brath2014_1,,pdf_directo,descargado,pdf_directo,http://ceur-ws.org/Vol-1311/paper3.pdf,Brath2014_1.pdf,3606498,3606498 bytes
+Brath2014_2,,pdf_directo,descargado,pdf_directo,http://ceur-ws.org/Vol-1311/paper3.pdf,Brath2014_2.pdf,3606498,3606498 bytes
+Willett2015,10.1109/MCG.2015.52,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Peter2015,10.1109/VAST.2015.7347681,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Dou2015,10.1109/VAST.2015.7347631,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Chen2016,10.1145/2856767.2856787,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+GraellsGarrido2016,10.1145/2856767.2856776,doi,descargado,unpaywall,https://arxiv.org/pdf/1601.00481,GraellsGarrido2016.pdf,2685981,2685981 bytes
+Hoque2016,10.1145/2856767.2856782,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Mahmud2016,10.1145/2856767.2856800,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Thom2016,10.1109/TVCG.2015.2511733,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:http_410)
+Collins2007,10.2312/VisSym/EuroVis07/051-058,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Zhao2013,10.1109/TVCG.2013.167,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:red_error)
+Chang2013,10.1109/PacificVis.2013.6596122,doi,descargado,unpaywall,https://ontariotechu.scholaris.ca/bitstreams/6ce50881-5c93-4431-b30d-178484067209/download,Chang2013.pdf,6469002,6469002 bytes
+Kim2014_2,,pdf_directo,url_muerto,,,,,"red_error: HTTPConnectionPool(host='vialab.dc-uoit.net', port=80): Max retries exceeded with url: /wordpress/wp-content/papercite-d"
+El-Assady2016,10.1111/cgf.12919,doi,descargado,unpaywall,https://kops.uni-konstanz.de/bitstreams/eba88d7c-875f-4b83-908a-d2cfe004a5eb/download,El-Assady2016.pdf,260676,260676 bytes
+Jusufi2016,10.2312/eurp.20161140,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Lamqaddam2016,10.2312/eurp.20161141,doi,oa_bloqueado,,,,,1 candidatas fallidas (openalex:http_404)
+Riehmann2016,10.2312/eurp.20161144,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Szafir2016,10.1111/cgf.12918,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Zhang2016,10.1111/cgf.12920,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Zhao2016,10.1007/s11042-014-2184-y,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Krcadinac2016,10.1109/THMS.2015.2504081,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Li2016,10.1007/s12650-015-0330-x,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Brath2016_1,,pdf_directo,descargado,pdf_directo,http://ceur-ws.org/Vol-1655/brath.pdf,Brath2016_1.pdf,11315873,11315873 bytes
+Brath2016_2,,pdf_directo,descargado,pdf_directo,http://ceur-ws.org/Vol-1655/brath.pdf,Brath2016_2.pdf,11315873,11315873 bytes
+Brath2016_3,10.1016/j.sheji.2016.05.003,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_403)
+Brath2016_4,10.1016/j.sheji.2016.05.003,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_403) [DOI duplicado; ver Brath2016_3]
+Asokarajan2016,10.2312/eurova.20161119,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Liu2013,10.1145/2487788.2487836,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Pupi2014,10.1007/978-3-319-07854-0_1,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Cresci2014,,pdf_directo,descargado,pdf_directo,http://www.lrec-conf.org/proceedings/lrec2014/workshops/LREC2014Workshop-ComeHackwithOpeNER%20Proceeedings.pdf,Cresci2014.pdf,4222629,4222629 bytes
+Chen2015,10.1109/SII.2015.7405055,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Chi2015,10.1109/TVCG.2015.2440241,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hennig2014,10.1109/DSAA.2014.7058131,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Bembenik2016,10.1007/978-3-319-44039-2_6,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Cervantes2015,10.1145/2824893.2824903,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Das2012,10.1145/2254129.2254173,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hennig2015,10.1109/DSAA.2015.7344885,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Brasoveanu2012,10.1145/2254556.2254655,doi,descargado,openalex,https://eprints.weblyzard.com/48/1/avi2012-brasoveanu.pdf,Brasoveanu2012.pdf,868305,868305 bytes
+Qiu2015,10.1145/2837185.2837261,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Chen2015_2,10.1109/ICDMW.2015.72,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Dai2016,10.1145/2955129.2955148,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Tsirakis2017,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Zhao2016_2,10.1109/ICACI.2016.7449835,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Sijtsma2016,10.1145/2911451.2911470,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hoeber2016,10.1108/OIR-02-2015-0067,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Pino2016,10.1109/CCNC.2016.7444775,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Yu2016,10.1145/2821513,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:http_403)
+Wu2012,10.1109/SocialCom-PASSAT.2012.40,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wu2013,10.1145/2466627.2466671,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Brooks2015,10.1109/VAST.2015.7347637,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+DiSciascio2015,10.1109/VAST.2015.7347686,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Dong2015,10.1109/VAST.2015.7347675,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Mohammad2016,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Hetzler1998_1,10.1109/INFVIS.1998.729570,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hetzler1998_2,10.1109/INFVIS.1998.729570,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex [DOI duplicado; ver Hetzler1998_1]
+Hetzler1998_3,10.1109/INFVIS.1998.729570,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex [DOI duplicado; ver Hetzler1998_1]
+Soto2015,10.1145/2812115,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wang2016,10.1145/2968220.2968242,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:no_es_pdf)
+Hearst1994,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Jones1998,10.1145/288392.288595,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_403)
+He2016,10.1145/2968220.2968244,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Ji2016,10.1145/2968220.2968246,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Dehiya2016,,pdf_directo,descargado,pdf_directo,http://www3.cs.stonybrook.edu/~mueller/papers/Analyzing%20Hillary%20Clinton%20Emails%20VIS%202016.pdf,Dehiya2016.pdf,163407,163407 bytes
+Kwon2016,10.1109/TVCG.2015.2467555,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:no_es_pdf)
+Wang2016_2,10.1109/VAST.2016.7883511,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Fu2017,10.1109/TVCG.2016.2598444,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Liu2016_2,10.1109/VAST.2016.7883513,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Liu2016_3,10.1109/VAST.2016.7883513,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex [DOI duplicado; ver Liu2016_2]
+Heimerl2012,10.1109/TVCG.2012.277,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Heimerl2014,10.1109/HICSS.2014.231,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Heimerl2016_2,10.1109/VAST.2016.7883507,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Koch2011,10.1109/TVCG.2010.85,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hong2016,10.1145/2968220.2972225,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Sun2016,10.1145/2968220.2968227,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Liu2016_4,10.1109/TVCG.2015.2509990,doi,descargado,unpaywall,https://arxiv.org/pdf/1512.04042,Liu2016_4.pdf,8826464,8826464 bytes
+Liu2015_2,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Tat2002,10.1109/IV.2002.1028751,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Plaisant2006,10.1145/1141753.1141781,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Eick2006,10.1109/VAST.2006.261417,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wong2003,10.1109/INFVIS.2003.1249014,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Landauer2004,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Chi2006,10.1109/VAST.2006.261418,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Shen2017,10.1109/TVCG.2016.2598465,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Berger2017,10.1109/TVCG.2016.2598667,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hu2017,10.1109/TVCG.2016.2598590,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kim2017,10.1109/TVCG.2016.2598445,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Felix2017,10.1109/TVCG.2016.2598447,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Viegas2006,10.1145/1124772.1124919,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Gilbert2007,10.1007/978-3-540-74800-7_25,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Ishikawa2007,10.1007/978-3-540-74851-9_20,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:no_es_pdf)
+Pan2007,10.1109/VAST.2007.4389019,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Swan2000,10.1145/345508.345546,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Schubert2014,10.1145/2623330.2623740,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Schubert2016,10.1145/2949689.2949699,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Ruppert2016,10.1145/2968220.2968223,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Calderon2014,10.1109/HICSS.2014.176,doi,descargado,unpaywall,https://ieeexplore.ieee.org/ielx7/6751593/6758592/06758773.pdf,Calderon2014.pdf,288956,288956 bytes
+Caragea2014,,pdf_directo,url_muerto,,,,,http_503: HTTP 503
+Torkildson2014,10.1007/978-3-319-10831-5_9,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Lu2015,10.1145/2740908.2741720,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Chen2017,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Gu2017,10.1177/1473871616630778,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Indratmo2008,10.1145/1385569.1385578,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kuksenok2012,,pdf_directo,url_muerto,,,,,http_404: HTTP 404
+Neviarouskaya2014,10.1145/2535912,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Sung2016,10.1145/2851581.2892327,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Greenberg1996,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Roseman1996,10.1145/226159.226162,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:no_es_pdf)
+Zimmer2017,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Kaye2012,10.1145/2212776.2212856,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Huang2017,10.1145/3038462.3038469,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Jentner2017,10.2312/eurova.20171113,doi,oa_bloqueado,,,,,1 candidatas fallidas (openalex:no_es_pdf)
+Hundt2017,10.2312/eurp.20171185,doi,descargado,openalex,https://kops.uni-konstanz.de/server/api/core/bitstreams/0a98f531-ef20-4345-b129-e8f5c4b3b2a5/content,Hundt2017.pdf,216097,216097 bytes
+El-Assady2017,10.1111/cgf.13181,doi,descargado,unpaywall,https://kops.uni-konstanz.de/bitstreams/ea8142e7-600e-4da6-93ed-a34ab3a9df0d/download,El-Assady2017.pdf,640728,640728 bytes
+Humayoun2017,10.2312/eurovisshort.20171149,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Rios2017,10.1145/3019612.3019811,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Godwin2017,10.2312/eurovisshort.20171128,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Nualart2017,10.2312/eurp.20171156,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kucher2017,10.1145/3132169,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Martins2017,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Sheidin2017,10.2312/eurovisshort.20171138,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Stoffel2017,10.1111/cgf.13179,doi,descargado,unpaywall,https://kops.uni-konstanz.de/bitstreams/ce1cfbd7-5403-4c02-8a15-f5bff4915104/download,Stoffel2017.pdf,404469,404469 bytes
+Xu2017,10.1109/PACIFICVIS.2017.8031600,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hohman2017,,pdf_directo,descargado,pdf_directo,http://vis4dh.dbvis.de/papers/2017/A%20Viz%20of%20Ice%20and%20Fire%20Exploring%20Entertainment%20Video%20Using%20Color%20and%20Dialogue.pdf,Hohman2017.pdf,3845869,3845869 bytes
+Bader2017,10.1145/3030024.3040982,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Gao2017,10.1145/3025171.3025230,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Cho2017,10.1109/VAST.2017.8585658,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Lee2009,10.1109/CIT.2009.131,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+PerezMessina2018,10.1145/3172944.3173004,doi,descargado,unpaywall,https://arxiv.org/pdf/1712.06179,PerezMessina2018.pdf,1785577,1785577 bytes
+Han2016,,pdf_directo,descargado,pdf_directo,http://poloclub.gatech.edu/idea2016/papers/p46-han.pdf,Han2016.pdf,1132556,1132556 bytes
+Kucher2018,10.5220/0006539101680175,doi,descargado,unpaywall,https://lnu.diva-portal.org/smash/get/diva2:1151592/FULLTEXT01,Kucher2018.pdf,1136553,1136553 bytes
+Skeppstedt2018,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Kucher2018_2,10.1145/3231622.3231641,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+GomezZara2018,10.1145/3172944.3172993,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Harris2018,,pdf_directo,descargado,pdf_directo,http://ceur-ws.org/Vol-2068/esida3.pdf,Harris2018.pdf,1033662,1033662 bytes
+Chamberlain2018,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Wu2018,10.1109/TVCG.2017.2764459,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Fu2018,10.1145/3162075,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:http_403)
+Topal2017,10.1108/IDD-05-2017-0045,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kim2018,10.1109/TVCG.2017.2744118,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:http_403)
+Valdiviezo2017,10.1145/3151470.3151475,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Meersbergen2017,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Jiranantanagorn2016,10.1145/3010915.3010992,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Hoque2015,10.1145/2678025.2701370,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Nguyen2013,10.1109/BigData.2013.6691669,doi,descargado,unpaywall,https://arxiv.org/pdf/1308.1847,Nguyen2013.pdf,5345483,5345483 bytes
+Mitchell2013,10.1371/journal.pone.0064417,doi,descargado,unpaywall,https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0064417&type=printable,Mitchell2013.pdf,3491481,3491481 bytes
+Claster2010,10.1109/CIMSiM.2010.98,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Reckziegel2018,10.1109/TVCG.2018.2816208,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Wang2018,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Nazemi2015,10.1145/2809563.2809569,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Silvia2016,,pdf_directo,descargado,pdf_directo,http://vis4dh.dbvis.de/papers/2016/Visualizing%20Variation%20in%20Classical%20Text%20with%20Force%20Directed%20Storylines.pdf,Silvia2016.pdf,1806662,1806662 bytes
+Kherwa2014,10.1109/IAdCC.2014.6779394,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Cuenca2018,10.1109/TVCG.2018.2796591,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:red_error)
+Wright2017,10.1109/iV.2017.69,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+El-Assady2018,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Lu2018,10.1109/TVCG.2017.2752166,doi,oa_bloqueado,,,,,1 candidatas fallidas (semanticscholar:no_es_pdf)
+AbdulRahman2017,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Park2018,10.1109/TVCG.2017.2744478,doi,descargado,unpaywall,https://ieeexplore.ieee.org/ielx7/2945/8165924/08023823.pdf?arnumber=8023823,Park2018.pdf,2885533,2885533 bytes
+Dattolo2018,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Corbatto2018,,sin_doi,sin_doi,,,,,URL no contiene DOI
+Nguyen2018,10.1109/BigData.2018.8622097,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Dang2018,10.2312/eurova.20181104,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Li2018,10.2312/eurova.20181105,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Mueller2017,10.2312/eurova.20171111,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Ji2019,10.1109/TVCG.2019.2903946,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Kulahcioglu2019,10.1145/3301275.3302327,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex
+Watson2019,10.1145/3301275.3302302,doi,oa_bloqueado,,,,,1 candidatas fallidas (unpaywall:http_403)
+Karduni2019,10.1145/3301275.3302320,doi,no_oa,,,,,sin ubicaciones OA en Unpaywall/SemanticScholar/OpenAlex

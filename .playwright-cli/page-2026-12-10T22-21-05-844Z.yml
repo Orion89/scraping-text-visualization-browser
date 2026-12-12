@@ -1,0 +1,50 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: Text Visualization Browser
+        - generic [ref=e8]:
+          - text: A Visual Survey of Text Visualization Techniques (
+          - link "IEEE PacificVis 2015 short paper" [ref=e9] [cursor=pointer]:
+            - /url: https://doi.org/10.1109/PACIFICVIS.2015.7156366
+          - text: )
+        - generic [ref=e10]:
+          - text: Provided by
+          - link "ISOVIS group" [ref=e11] [cursor=pointer]:
+            - /url: https://cs.lnu.se/isovis/
+      - list [ref=e13]:
+        - listitem [ref=e14]:
+          - link "About" [ref=e15] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e16]:
+          - link "Summary" [ref=e17] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e18]:
+          - link "Add entry" [ref=e19] [cursor=pointer]:
+            - /url: "#"
+        - listitem [ref=e20]:
+          - link "Other surveys" [ref=e21] [cursor=pointer]:
+            - /url: "#"
+  - table [ref=e23]:
+    - rowgroup [ref=e24]:
+      - row [ref=e25]:
+        - 'cell "Techniques displayed: Search:  Time filter:" [ref=e26]':
+          - generic [ref=e28]:
+            - heading "Techniques displayed:" [level=5] [ref=e30]
+            - list [ref=e31]:
+              - listitem [ref=e32]:
+                - heading "Search:" [level=5] [ref=e33]
+                - generic [ref=e34]:
+                  - searchbox [ref=e35]
+                  - generic [ref=e36] [cursor=pointer]: 
+            - list [ref=e37]:
+              - listitem [ref=e38]:
+                - heading "Time filter:" [level=5] [ref=e39]
+            - list
+        - cell [ref=e42]:
+          - paragraph [ref=e47]: Here comes the content
+  - generic [ref=e50]:
+    - separator [ref=e51]
+    - paragraph [ref=e52]: © ISOVIS group 2014–2025. All rights for the technique images belong to their respective owners.
+    - paragraph [ref=e53]: "Version 1.9.9. Last updated: May 17, 2019"
+    - paragraph [ref=e54]: This website is using Google Analytics (for statistical purposes only) and cookies (for dismissible dialogs only).

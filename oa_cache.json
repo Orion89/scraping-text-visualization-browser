@@ -1,0 +1,5863 @@
+{
+ "10.1145/168642.168652": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://dl.acm.org/doi/pdf/10.1145/168642.168652",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/32.177365": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "http://www.cs.kent.edu/~jmaletic/cs63903/papers/Eick92.pdf",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/VAST.2007.4389004": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/bitstreams/4c7a0fdc-eb28-42f1-9a24-69b7f4ce8a52/download",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/TVCG.2008.172": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "http://www.cg.tuwien.ac.at/courses/InfoVis/papers/InfoVis2008%20The%20Word%20Tree%2C%20an%20Interactive%20Visual%20Concordance%20%5BWattenberg%5D.pdf",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1111/cgf.12125": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://ora.ox.ac.uk/objects/uuid:76b2c19b-1b50-4fc7-af14-b135bc7d2d25/files/m58fd1c275a52e0fe95d6df5ac987e5d2",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/THMS.2013.2285047": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/978-3-642-10745-0_61": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://hal-lirmm.ccsd.cnrs.fr/lirmm-00373643v2/document",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/TVCG.2013.162": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/2945.981848": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/cgf.12124": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/c5e6d7f1-181c-429b-93b7-ce75daf30545/content",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/1378773.1378789": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/381854.381893": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VISUAL.1992.235198": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/INFVIS.1995.528686": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2009.5333443": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2010.194": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/192426.192429": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.7155/jgaa.00302": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2493102.2493110": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2009.165": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2089094.2089096": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1023/A%3A1013673310093": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "openalex": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2009.122": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/j.1467-8659.2009.01439.x": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2009.139": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/d4286183-e421-41af-a08a-45d4ed4b701a/content",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/TVCG.2012.324": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "http://hdl.handle.net/10968/291",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/TVCG.2013.186": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2010.225": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2007.70592": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/ICDMW.2011.61": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "http://hdl.handle.net/10197/3243",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1111/j.1467-8659.2012.03109.x": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/ac84c65b-bbd7-41cb-862e-a490f100c490/content",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/TVCG.2012.96": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/j.1467-8659.2012.03107.x": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/INFVIS.2002.1173155": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2009.171": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2089094.2089099": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2245276.2245432": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/bitstreams/6f64df48-9963-4e7e-abb0-ec8aff7eaf3b/download",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/VAST.2012.6400485": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2011.100": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/MCG.2011.91": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/j.1467-8659.2011.01923.x": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/j.1467-8659.2012.03108.x": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "http://www.cc.gatech.edu/%7Ejohn.stasko/papers/eurovis12-ivis.pdf",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1111/j.1467-8659.2011.01922.x": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.5220/0004754301950203": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://doi.org/10.5220/0004754301950203",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/ICDM.2011.135": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2011.179": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/259781fe-e3d8-48c8-b70e-0b237eba98c4/content",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/TVCG.2013.221": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://dr.ntu.edu.sg/bitstream/10356/100396/1/Xu%20et%20al_2013_TVCG.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/ICDEW.2010.5452710": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/cc23805c-cc4d-4eb5-b050-6a0479662dca/content",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/BigData.2013.6691709": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2011.6102461": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/j.1467-8659.2011.01921.x": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2011.239": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2010.154": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/1557019.1557077": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/MCG.2005.70": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/1255175.1255178": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/1321440.1321473": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/MCG.2004.22": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/INFVIS.2003.1249028": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2008.138": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/336597.336632": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/3-540-36222-3_4": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.5220/0004745301780186": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://doi.org/10.5220/0004745301780186",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/ICDM.2008.138": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://lirias.kuleuven.be/bitstream/123456789/246392/1/subasic_berendt_2008.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/1868914.1869023": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/cgf.12376": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 2
+  },
+  "candidates": [
+   {
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.12376",
+    "fuente": "unpaywall"
+   },
+   {
+    "url": "https://kops.uni-konstanz.de/bitstreams/4abfcb09-0d0e-4514-879a-5e71e0528f15/download",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1111/cgf.12377": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/cgf.12378": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.5220/0005292900290039": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/afbb7b47-dedb-4ef2-9324-fc22ca10e20c/content",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1007/s11192-009-0146-3": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://link.springer.com/content/pdf/10.1007/s11192-009-0146-3.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/VAST.2014.7042493": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2013.212": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "http://www.cc.gatech.edu/~hpark/papers/2013_tvcg_utopian.pdf",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1145/2207676.2207741": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2009.140": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/HICSS.2011.499": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2089094.2089102": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/bitstreams/1dbfc3fa-4bdc-4f60-a077-ede82b41c9d1/download",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/2207676.2207738": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2010.183": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/s11432-013-4867-9": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.2312/PE/EuroVAST/EuroVA12/049-053": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2009.5333919": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/caa48f1a-d58a-4a6d-9a5e-a90a19d85326/content",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/TPC.2006.880743": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.2312/PE/EuroVAST/EuroVA12/061-065": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2013.227": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://hal.inria.fr/hal-00846260",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/2556288.2557228": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2470654.2481374": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1080/10447318.2014.905422": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://eprints.mdx.ac.uk/13807/8/merged_document_3.pdf",
+    "fuente": "openalex"
+   }
+  ]
+ },
+ "10.1145/2397696.2397700": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/1645953.1646023": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2212776.2223661": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://openresearch.ocadu.ca/id/eprint/1537/1/Diamond_Visualizing_2012.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1515/text-2013-0031": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2014.2346677": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2014.2346431": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2014.2346433": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2014.7042494": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2014.2346922": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2014.7042492": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2013.242": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2014.2346743": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2014.7042495": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2014.2346919": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2014.2346920": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2012.291": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/PACIFICVIS.2015.7156368": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2014.7042508": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/LDAV.2014.7013215": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2014.7042496": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2014.7042513": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2014.7042502": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2014.7042497": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2014.7042518": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2014.7042527": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2014.72": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/LDAV.2013.6675163": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2011.6102456": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VISSOFT.2013.6650529": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VISSOFT.2014.33": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2254556.2254572": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/j.1467-8659.2012.03120.x": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2012.6400484": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/223904.223912": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/258525.258582": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://dl.acm.org/doi/pdf/10.1145/258525.258582",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/VISUAL.1998.745302": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/INFVIS.1998.729568": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/312624.312634": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://dl.acm.org/doi/pdf/10.1145/312624.312634",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/1060745.1060797": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/1124772.1124890": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2014.2388208": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/1462014.1462025": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2010.5652922": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2010.129": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "http://www.mariandoerk.de/md/uploads/Research/Publications/doerk_infovis10_vbc.pdf",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/ICDMW.2010.188": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/ICTAI.2011.162": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://www.osti.gov/servlets/purl/1661491",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/1978942.1978975": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "http://hdl.handle.net/1721.1/72370",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/TVCG.2012.226": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://inria.hal.science/hal-01558715v1/file/daviewer.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1007/978-3-319-10831-5_1": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2684200.2684279": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TKDE.2014.2324581": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.2312/eurovisshort.20151130": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/cgf.12618": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/1988688.1988705": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/5c855d40-5b17-4b25-a528-4e960546f4de/content",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/2072298.2072044": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2305484.2305511": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://eprints.weblyzard.com/50/1/scharl2012a-exploitationOfKnowledge.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1007/11552253_12": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/s12650-014-0246-x": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2623330.2623620": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://ink.library.smu.edu.sg/sis_research/2250",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/VISUAL.1993.398863": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://dl.acm.org/doi/pdf/10.1145/170088.170095",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1007/11760146_6": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2013.5": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2011.43": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2011.42": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2011.95": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2009.31": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2009.14": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2009.57": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2008.28": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2007.71": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://openaccess.city.ac.uk/id/eprint/399/1/Interactive_Tag_Maps_and_Tag_Clouds_for_the_Multiscale_Exploration_of_Large_Spatio-temporal_Datasets.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/IV.2007.108": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2007.80": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/365024.365073": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2006.78": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2006.122": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2006.104": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1002/asi.20317": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "http://cluster.cis.drexel.edu/~cchen/citespace/doc/JASIST_CiteSpace_preprint.pdf",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1145/288392.288596": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://dl.acm.org/doi/pdf/10.1145/288392.288596",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/IV.2002.1028749": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2005.142": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2003.1217997": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://hdl.handle.net/11511/70055",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/IV.2005.153": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://openrepository.aut.ac.nz/bitstreams/55803651-b49b-4df2-aec1-b468cd48aeaf/download",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/IV.2004.1320163": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IV.2002.1028790": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2598153.2600056": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2598153.2600041": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/978-1-4471-4303-1_5": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://portal.research.lu.se/files/5427842/3166475.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1007/978-3-319-18117-2_6": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/765891.765961": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2467196": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2467991": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2012.264": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://engineering.purdue.edu/~elm/projects/typomapvis/typomapvis.pdf",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/TVCG.2015.2467759": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2467621": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2467620": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/1978942.1979167": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2468356.2468673": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/978-3-540-68825-9_3": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/HICSS.2006.107": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2467757": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/WI-IAT.2013.193": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/d44ccd5c-fae3-41cf-b84d-7342eadfefd5/content",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/TVCG.2015.2467554": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://arxiv.org/pdf/1512.04038",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/TVCG.2015.2467971": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2467811": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/91.940962": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/NLPKE.2011.6138166": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2002353.2002360": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://doras.dcu.ie/15070/2/IVITA2010-camera-ready.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/NLPKE.2009.5313815": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/s00371-010-0446-x": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://infoscience.epfl.ch/bitstreams/f4d160c7-ea1f-4dcb-9913-2a40933bff26/download",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1007/s12650-015-0323-9": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2339530.2339772": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/978-3-642-04409-0_22": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/ICSC.2010.40": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/s11192-011-0349-2": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2467452": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://research-repository.st-andrews.ac.uk/bitstream/10023/7687/1/infoVis2015_sciFi_final.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/TVCG.2015.2467618": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2467531": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/MCG.2015.52": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2015.7347681": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2015.7347631": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2856767.2856787": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2856767.2856776": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://arxiv.org/pdf/1601.00481",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/2856767.2856782": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2856767.2856800": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2511733": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://zenodo.org/record/3456243",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.2312/VisSym/EuroVis07/051-058": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2013.167": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://hal.inria.fr/hal-01558714/file/pivotslice.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/PacificVis.2013.6596122": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 2
+  },
+  "candidates": [
+   {
+    "url": "https://ontariotechu.scholaris.ca/bitstreams/6ce50881-5c93-4431-b30d-178484067209/download",
+    "fuente": "unpaywall"
+   },
+   {
+    "url": "https://ontariotechu.scholaris.ca/bitstreams/979d2a82-cfae-4247-a1a2-76fd913e45a2/download",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1111/cgf.12919": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/bitstreams/eba88d7c-875f-4b83-908a-d2cfe004a5eb/download",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.2312/eurp.20161140": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.2312/eurp.20161141": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://lirias.kuleuven.be/bitstream/123456789/558438/1/16-186.pdf",
+    "fuente": "openalex"
+   }
+  ]
+ },
+ "10.2312/eurp.20161144": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/cgf.12918": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/cgf.12920": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/s11042-014-2184-y": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/THMS.2015.2504081": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/s12650-015-0330-x": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1016/j.sheji.2016.05.003": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S2405872616300107/pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.2312/eurova.20161119": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2487788.2487836": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/978-3-319-07854-0_1": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/SII.2015.7405055": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2440241": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/DSAA.2014.7058131": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/978-3-319-44039-2_6": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2824893.2824903": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2254129.2254173": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/DSAA.2015.7344885": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2254556.2254655": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://eprints.weblyzard.com/48/1/avi2012-brasoveanu.pdf",
+    "fuente": "openalex"
+   }
+  ]
+ },
+ "10.1145/2837185.2837261": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/ICDMW.2015.72": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2955129.2955148": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/ICACI.2016.7449835": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2911451.2911470": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1108/OIR-02-2015-0067": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/CCNC.2016.7444775": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2821513": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://pure.ulster.ac.uk/en/publications/2e26b7ea-d898-4186-96ef-cff23d71e4a8",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/SocialCom-PASSAT.2012.40": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2466627.2466671": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2015.7347637": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2015.7347686": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2015.7347675": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/INFVIS.1998.729570": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2812115": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2968220.2968242": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://repository.ust.hk/ir/Record/1783.1-83388",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/288392.288595": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://dl.acm.org/doi/pdf/10.1145/288392.288595",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/2968220.2968244": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2968220.2968246": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2467555": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4638132/",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/VAST.2016.7883511": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2016.2598444": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2016.7883513": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2012.277": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/HICSS.2014.231": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2016.7883507": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2010.85": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2968220.2972225": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2968220.2968227": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2015.2509990": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://arxiv.org/pdf/1512.04042",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/IV.2002.1028751": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/1141753.1141781": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2006.261417": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/INFVIS.2003.1249014": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2006.261418": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2016.2598465": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2016.2598667": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2016.2598590": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2016.2598445": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2016.2598447": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/1124772.1124919": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/978-3-540-74800-7_25": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1007/978-3-540-74851-9_20": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://nagoya.repo.nii.ac.jp/records/7308",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/VAST.2007.4389019": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/345508.345546": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2623330.2623740": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2949689.2949699": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2968220.2968223": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/HICSS.2014.176": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://ieeexplore.ieee.org/ielx7/6751593/6758592/06758773.pdf",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1007/978-3-319-10831-5_9": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2740908.2741720": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1177/1473871616630778": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/1385569.1385578": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2535912": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2851581.2892327": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/226159.226162": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://doi.org/10.11575/prism/30657",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1145/2212776.2212856": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/3038462.3038469": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.2312/eurova.20171113": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "http://nbn-resolving.de/urn:nbn:de:bsz:352-0-419041",
+    "fuente": "openalex"
+   }
+  ]
+ },
+ "10.2312/eurp.20171185": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/0a98f531-ef20-4345-b129-e8f5c4b3b2a5/content",
+    "fuente": "openalex"
+   }
+  ]
+ },
+ "10.1111/cgf.13181": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/bitstreams/ea8142e7-600e-4da6-93ed-a34ab3a9df0d/download",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.2312/eurovisshort.20171149": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/3019612.3019811": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.2312/eurovisshort.20171128": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.2312/eurp.20171156": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/3132169": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.2312/eurovisshort.20171138": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1111/cgf.13179": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://kops.uni-konstanz.de/bitstreams/ce1cfbd7-5403-4c02-8a15-f5bff4915104/download",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/PACIFICVIS.2017.8031600": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/3030024.3040982": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/3025171.3025230": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/VAST.2017.8585658": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/CIT.2009.131": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/3172944.3173004": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://arxiv.org/pdf/1712.06179",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.5220/0006539101680175": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://lnu.diva-portal.org/smash/get/diva2:1151592/FULLTEXT01",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/3231622.3231641": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/3172944.3172993": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2017.2764459": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/3162075": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=6382&context=sis_research",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1108/IDD-05-2017-0045": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2017.2744118": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://hdl.handle.net/20.500.11820/38200ad1-f671-4a2f-9f01-33584a7bbcb8",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1145/3151470.3151475": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/3010915.3010992": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2678025.2701370": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/BigData.2013.6691669": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://arxiv.org/pdf/1308.1847",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1371/journal.pone.0064417": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 2
+  },
+  "candidates": [
+   {
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0064417&type=printable",
+    "fuente": "unpaywall"
+   },
+   {
+    "url": "https://arxiv.org/pdf/1302.3299",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/CIMSiM.2010.98": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2018.2816208": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/2809563.2809569": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/IAdCC.2014.6779394": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2018.2796591": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://hal-lirmm.ccsd.cnrs.fr/lirmm-01693077/document",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/iV.2017.69": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2017.2752166": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://doi.org/10.1109/tvcg.2017.2752166",
+    "fuente": "semanticscholar"
+   }
+  ]
+ },
+ "10.1109/TVCG.2017.2744478": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://ieeexplore.ieee.org/ielx7/2945/8165924/08023823.pdf?arnumber=8023823",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1109/BigData.2018.8622097": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.2312/eurova.20181104": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.2312/eurova.20181105": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.2312/eurova.20171111": {
+  "unpaywall": {
+   "found": false,
+   "is_oa": null,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": true,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1109/TVCG.2019.2903946": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/3301275.3302327": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ },
+ "10.1145/3301275.3302302": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": true,
+   "n": 1
+  },
+  "candidates": [
+   {
+    "url": "https://dl.acm.org/doi/pdf/10.1145/3301275.3302302",
+    "fuente": "unpaywall"
+   }
+  ]
+ },
+ "10.1145/3301275.3302320": {
+  "unpaywall": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "s2": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "openalex": {
+   "found": true,
+   "is_oa": false,
+   "n": 0
+  },
+  "candidates": []
+ }
+}
